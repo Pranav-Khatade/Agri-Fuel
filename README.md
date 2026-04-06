@@ -1,16 +1,53 @@
-# AgriFuel India: 2G Bio-Refinery & Logistics Suite## [Industrial IoT | Supply Chain Optimization | Sustainability]AgriFuel India is a decentralized digital and physical infrastructure for converting agricultural waste (crop husk) into high-purity ethanol. We bridge the 320 Crore Liter national supply gap using a tech-enabled Hub and Spoke model.## 1. The Engineering LogicThe project is built on a stoichiometric foundation. We calculate the Actual Ethanol Yield ($Y_a$) per tonne of dry biomass to ensure the viability of the 5 TPD (Tonnes Per Day) plants:$$Y_a = m_{bio} \cdot f_{cell} \cdot \eta_{hyd} \cdot \eta_{ferm} \cdot 0.511$$## 2. Tech Stack### // Software & BackendFrontend: Flutter (Cross-platform app for farmer onboarding and real-time payments)Backend: Node.js (NestJS) microservices for modular scalabilityDatabase: PostgreSQL (Relational farmer data) + Redis (Real-time truck location caching)APIs: Google Maps Routes API for pathfinding optimization### // Industrial IoT (IIoT)Hardware: ESP32 / Arduino (At-source refinery monitoring)Protocols: MQTT for low-latency sensor data transmission to AWS IoT CoreMonitoring: Grafana dashboards for real-time purity ($99.6\%+$) and temperature tracking## 3. Repository StructureBash# Project root directory
-├── firmware/              # // ESP32/C++ firmware for refinery sensors
-├── mobile_app/            # // Flutter codebase for "AgriFuel Connect"
-├── logistics_engine/      # // Python algorithms for biomass collection routing
-├── backend/               # // Node.js API for supply chain orchestration
-├── financial_model/       # // LaTeX and Excel-based ROI simulations
-└── docs/                  # // References to Lok Sabha 2023 data and PM JI-VAN policies
-## 4. Key Metrics & ImpactCapacity: 5 TPD per modular refinery spoke.Economic Target: 43% EBITDA Margin by Year 5 through Pharma-mix arbitrage.Forex Impact: Contributing to the ₹24,300 Crore national savings target.Environmental: Active prevention of $PM_{2.5}$ emissions via 100% stubble burning avoidance.## 5. Installation & Simulation### // PrerequisitesFlutter SDK (Version 3.10+)Node.js (Version 18+)Python 3.9 (with numpy and googlemaps libraries)### // Setup InstructionsBash# 1. Clone the AgriFuel industrial repository
-git clone https://github.com/pranav-ce/agrifuel-india.git
+# # AgriFuel India: 2G Bio-Refinery & Logistics Suite
 
-# 2. Initialize the logistics optimization engine
-cd logistics_engine && pip install -r requirements.txt
+### ## [Industrial IoT | Supply Chain Optimization | Sustainability]
 
-# 3. Launch the local development server for the backend
-cd ../backend && npm run start:dev
-## 6. Regulatory & Financial De-RiskingThis project is architected to be compliant with:PM JI-VAN Yojana: Providing crucial CAPEX support for 2G units.Interest Subvention Scheme: Leveraging the 6% interest subsidy as cited in official parliamentary records.Carbon Credit Trading Scheme (CCTS) 2026: Monetizing avoided burning events.## 7. License & ContactProject Lead: Pranav (3rd Year Computer Engineering)Tagline: Waste to Watts: Powering India’s Future, One Husk at a Time.License: Distributed under the MIT License.### // Note for Hackathon JudgesThis repository represents the "Digital Twin" of a physical bio-refinery. It focuses on solving the logistics of biomass (the biggest hurdle in 2G ethanol) through automated route optimization and ensuring high-margin quality control through real-time IoT purity monitoring.
+**AgriFuel India** is a decentralized digital and physical infrastructure for converting agricultural waste (crop husk) into high-purity ethanol. We bridge the **320 Crore Liter** national supply gap using a tech-enabled Hub and Spoke model.
+
+---
+
+## ## 1. The Engineering Logic
+
+The project is built on a stoichiometric foundation. We calculate the **Actual Ethanol
+Yield ($Y_a$)** per tonne of dry biomass to ensure the viability of the 5 TPD (Tonnes
+Per Day) plants:
+
+$$Y_a = m_{bio} \cdot f_{cell} \cdot \eta_{hyd} \cdot \eta_{ferm} \cdot 0.511$$
+
+---
+
+## 2. Key Metrics & ImpactCapacity: 5 TPD per modular refinery spoke.Economic Target:
+
+43% EBITDA Margin by Year 5 through Pharma-mix arbitrage.Forex Impact: Contributing to
+the ₹24,300 Crore national savings target.Environmental: Active prevention of
+$PM_{2.5}$ emissions via 100% stubble burning avoidance.
+
+---
+
+## 3. Regulatory & Financial De-Risking
+This project is architected to be compliant with:
+
+PM JI-VAN Yojana: Providing crucial CAPEX support for 2G units.
+
+Interest Subvention Scheme: Leveraging the 6% interest subsidy as cited in official
+parliamentary records.
+
+Carbon Credit Trading Scheme (CCTS) 2026: Monetizing avoided burning events.
+
+---
+
+## 4. License & Contact
+Project Lead: Pranav (3rd Year Computer Engineering)
+
+Tagline: Waste to Watts: Powering India’s Future, One Husk at a Time.
+
+License: Distributed under the MIT License.
+
+---
+
+### // Note for Hackathon Judges
+
+This repository represents the "Digital Twin" of a physical bio-refinery. It focuses on
+solving the logistics of biomass (the biggest hurdle in 2G ethanol) through automated
+route optimization and ensuring high-margin quality control through real-time IoT purity
+monitoring.
